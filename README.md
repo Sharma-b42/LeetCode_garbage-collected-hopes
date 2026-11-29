@@ -90,6 +90,7 @@ __This contains all the LeetCode solutions of mine.__
 | [1492-the-kth-factor-of-n](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [3115-maximum-prime-difference](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3115-maximum-prime-difference/) | Medium |
 | [3360-stone-removal-game](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
@@ -211,6 +212,7 @@ __This contains all the LeetCode solutions of mine.__
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/2940-find-building-where-alice-and-bob-can-meet/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
+| [3115-maximum-prime-difference](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3115-maximum-prime-difference/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
@@ -865,6 +867,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0952-largest-component-size-by-common-factor](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
 | [1492-the-kth-factor-of-n](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [3115-maximum-prime-difference](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3115-maximum-prime-difference/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Prime Factorization
 | Problem Name | Difficulty |
@@ -925,4 +928,8 @@ __This contains all the LeetCode solutions of mine.__
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0139-word-break/) | Medium |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3115-maximum-prime-difference](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3115-maximum-prime-difference/) | Medium |
 <!---LeetCode Topics End-->
