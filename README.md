@@ -84,6 +84,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0877-stone-game](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0877-stone-game/) | Medium |
+| [0913-cat-and-mouse](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0913-cat-and-mouse/) | Hard |
 | [0932-beautiful-array](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0932-beautiful-array/) | Medium |
 | [0952-largest-component-size-by-common-factor](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
@@ -262,6 +263,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0746-min-cost-climbing-stairs](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0790-domino-and-tromino-tiling](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0790-domino-and-tromino-tiling/) | Medium |
 | [0877-stone-game](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0877-stone-game/) | Medium |
+| [0913-cat-and-mouse](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0913-cat-and-mouse/) | Hard |
 | [1137-n-th-tribonacci-number](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1191-k-concatenation-maximum-sum](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1191-k-concatenation-maximum-sum/) | Medium |
@@ -663,6 +665,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0743-network-delay-time](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0743-network-delay-time/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0841-keys-and-rooms/) | Medium |
+| [0913-cat-and-mouse](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0913-cat-and-mouse/) | Hard |
 | [1129-shortest-path-with-alternating-colors](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1129-shortest-path-with-alternating-colors/) | Medium |
 | [1311-get-watched-videos-by-your-friends](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium |
@@ -740,6 +743,7 @@ __This contains all the LeetCode solutions of mine.__
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0139-word-break](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0139-word-break/) | Medium |
+| [0913-cat-and-mouse](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0913-cat-and-mouse/) | Hard |
 | [1137-n-th-tribonacci-number](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
@@ -945,6 +949,7 @@ __This contains all the LeetCode solutions of mine.__
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0913-cat-and-mouse](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0913-cat-and-mouse/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3620-network-recovery-pathways/) | Hard |
 ## Brainteaser
 | Problem Name | Difficulty |
@@ -955,11 +960,13 @@ __This contains all the LeetCode solutions of mine.__
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0292-nim-game/) | Easy |
 | [0877-stone-game](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0877-stone-game/) | Medium |
+| [0913-cat-and-mouse](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0913-cat-and-mouse/) | Hard |
 ## Game Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0292-nim-game/) | Easy |
 | [0877-stone-game](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0877-stone-game/) | Medium |
+| [0913-cat-and-mouse](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0913-cat-and-mouse/) | Hard |
 ## Nim Game
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -972,4 +979,5 @@ __This contains all the LeetCode solutions of mine.__
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0877-stone-game](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0877-stone-game/) | Medium |
+| [0913-cat-and-mouse](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0913-cat-and-mouse/) | Hard |
 <!---LeetCode Topics End-->
