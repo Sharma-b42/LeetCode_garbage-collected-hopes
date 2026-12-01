@@ -180,6 +180,7 @@ __This contains all the LeetCode solutions of mine.__
 | [1207-unique-number-of-occurrences](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1268-search-suggestions-system](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1268-search-suggestions-system/) | Medium |
+| [1301-number-of-paths-with-max-score](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1301-number-of-paths-with-max-score/) | Hard |
 | [1311-get-watched-videos-by-your-friends](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1354-construct-target-array-with-multiple-sums](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1354-construct-target-array-with-multiple-sums/) | Hard |
@@ -271,6 +272,7 @@ __This contains all the LeetCode solutions of mine.__
 | [1137-n-th-tribonacci-number](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1191-k-concatenation-maximum-sum](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1191-k-concatenation-maximum-sum/) | Medium |
+| [1301-number-of-paths-with-max-score](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1301-number-of-paths-with-max-score/) | Hard |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
@@ -489,6 +491,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0463-island-perimeter](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0994-rotting-oranges](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1301-number-of-paths-with-max-score](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1301-number-of-paths-with-max-score/) | Hard |
 | [1765-map-of-highest-peak](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1765-map-of-highest-peak/) | Medium |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
