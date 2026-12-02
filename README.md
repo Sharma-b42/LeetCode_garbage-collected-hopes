@@ -30,6 +30,7 @@ __This contains all the LeetCode solutions of mine.__
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0022-generate-parentheses](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0049-group-anagrams](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0072-edit-distance](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0072-edit-distance/) | Medium |
@@ -255,6 +256,7 @@ __This contains all the LeetCode solutions of mine.__
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0062-unique-paths](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0072-edit-distance](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0072-edit-distance/) | Medium |
@@ -749,6 +751,7 @@ __This contains all the LeetCode solutions of mine.__
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0022-generate-parentheses](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0077-combinations](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0077-combinations/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0093-restore-ip-addresses/) | Medium |
 | [0216-combination-sum-iii](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0216-combination-sum-iii/) | Medium |
@@ -1012,4 +1015,8 @@ __This contains all the LeetCode solutions of mine.__
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1201-ugly-number-iii/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0022-generate-parentheses](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0022-generate-parentheses/) | Medium |
 <!---LeetCode Topics End-->
