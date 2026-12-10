@@ -137,6 +137,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0049-group-anagrams](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0051-n-queens](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0051-n-queens/) | Hard |
 | [0056-merge-intervals](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0056-merge-intervals/) | Medium |
+| [0078-subsets](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0078-subsets/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
@@ -461,6 +462,7 @@ __This contains all the LeetCode solutions of mine.__
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0078-subsets](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0078-subsets/) | Medium |
 | [0136-single-number](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0136-single-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0338-counting-bits](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0338-counting-bits/) | Easy |
@@ -846,6 +848,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0046-permutations](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0051-n-queens/) | Hard |
 | [0077-combinations](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0077-combinations/) | Medium |
+| [0078-subsets](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0078-subsets/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0093-restore-ip-addresses/) | Medium |
 | [0216-combination-sum-iii](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0216-combination-sum-iii/) | Medium |
 | [0494-target-sum](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0494-target-sum/) | Medium |
