@@ -133,6 +133,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0039-combination-sum](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0039-combination-sum/) | Medium |
 | [0041-first-missing-positive](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0041-first-missing-positive/) | Hard |
 | [0042-trapping-rain-water](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0046-permutations](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0056-merge-intervals/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
@@ -838,6 +839,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0039-combination-sum/) | Medium |
+| [0046-permutations](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0046-permutations/) | Medium |
 | [0077-combinations](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0077-combinations/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0093-restore-ip-addresses/) | Medium |
 | [0216-combination-sum-iii](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0216-combination-sum-iii/) | Medium |
