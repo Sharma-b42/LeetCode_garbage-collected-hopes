@@ -693,6 +693,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0199-binary-tree-right-side-view](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0226-invert-binary-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0437-path-sum-iii](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0437-path-sum-iii/) | Medium |
 | [0450-delete-node-in-a-bst](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0450-delete-node-in-a-bst/) | Medium |
@@ -720,6 +721,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0199-binary-tree-right-side-view](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0207-course-schedule/) | Medium |
+| [0226-invert-binary-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0399-evaluate-division](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0437-path-sum-iii](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0437-path-sum-iii/) | Medium |
@@ -754,6 +756,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0199-binary-tree-right-side-view](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0207-course-schedule/) | Medium |
+| [0226-invert-binary-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0399-evaluate-division](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0463-island-perimeter](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0547-number-of-provinces](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0547-number-of-provinces/) | Medium |
@@ -792,6 +795,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0199-binary-tree-right-side-view](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0226-invert-binary-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0437-path-sum-iii](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0437-path-sum-iii/) | Medium |
 | [0450-delete-node-in-a-bst](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0450-delete-node-in-a-bst/) | Medium |
