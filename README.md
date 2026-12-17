@@ -6,6 +6,7 @@ __This contains all the LeetCode solutions of mine.__
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0016-3sum-closest](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0016-3sum-closest/) | Medium |
 | [0042-trapping-rain-water](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0042-trapping-rain-water/) | Hard |
@@ -30,6 +31,7 @@ __This contains all the LeetCode solutions of mine.__
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0014-longest-common-prefix](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0020-valid-parentheses](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0020-valid-parentheses/) | Easy |
@@ -306,6 +308,7 @@ __This contains all the LeetCode solutions of mine.__
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0022-generate-parentheses](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0042-trapping-rain-water](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0062-unique-paths](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0062-unique-paths/) | Medium |
@@ -1075,6 +1078,7 @@ __This contains all the LeetCode solutions of mine.__
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0214-shortest-palindrome](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0214-shortest-palindrome/) | Hard |
 ## Suffix Array
 | Problem Name | Difficulty |
