@@ -700,6 +700,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0437-path-sum-iii](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0437-path-sum-iii/) | Medium |
 | [0450-delete-node-in-a-bst](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0450-delete-node-in-a-bst/) | Medium |
+| [0543-diameter-of-binary-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0687-longest-univalue-path](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0687-longest-univalue-path/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
@@ -730,6 +731,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0399-evaluate-division](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0437-path-sum-iii](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0437-path-sum-iii/) | Medium |
 | [0463-island-perimeter](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0463-island-perimeter/) | Easy |
+| [0543-diameter-of-binary-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0687-longest-univalue-path](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0687-longest-univalue-path/) | Medium |
 | [0743-network-delay-time](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0743-network-delay-time/) | Medium |
@@ -804,6 +806,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0437-path-sum-iii](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0437-path-sum-iii/) | Medium |
 | [0450-delete-node-in-a-bst](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0450-delete-node-in-a-bst/) | Medium |
+| [0543-diameter-of-binary-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0687-longest-univalue-path](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0687-longest-univalue-path/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
@@ -818,6 +821,7 @@ __This contains all the LeetCode solutions of mine.__
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
+| [0543-diameter-of-binary-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0687-longest-univalue-path](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0687-longest-univalue-path/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 ## Binary Lifting
