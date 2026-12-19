@@ -95,6 +95,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0062-unique-paths](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0279-perfect-squares](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0279-perfect-squares/) | Medium |
 | [0292-nim-game](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0292-nim-game/) | Easy |
 | [0384-shuffle-an-array](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0384-shuffle-an-array/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -330,6 +331,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0139-word-break](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0139-word-break/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0198-house-robber/) | Medium |
+| [0279-perfect-squares](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0279-perfect-squares/) | Medium |
 | [0338-counting-bits](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0338-counting-bits/) | Easy |
 | [0392-is-subsequence](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0392-is-subsequence/) | Easy |
 | [0435-non-overlapping-intervals](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
@@ -778,6 +780,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0200-number-of-islands](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0226-invert-binary-tree/) | Easy |
+| [0279-perfect-squares](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0279-perfect-squares/) | Medium |
 | [0399-evaluate-division](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0463-island-perimeter](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0547-number-of-provinces](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0547-number-of-provinces/) | Medium |
@@ -1159,6 +1162,7 @@ __This contains all the LeetCode solutions of mine.__
 ## Knapsack Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0279-perfect-squares](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0279-perfect-squares/) | Medium |
 | [0494-target-sum](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0494-target-sum/) | Medium |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
@@ -1250,4 +1254,8 @@ __This contains all the LeetCode solutions of mine.__
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0279-perfect-squares](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0279-perfect-squares/) | Medium |
 <!---LeetCode Topics End-->
