@@ -181,6 +181,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0287-find-the-duplicate-number](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0307-range-sum-query-mutable](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0307-range-sum-query-mutable/) | Medium |
+| [0322-coin-change](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0322-coin-change/) | Medium |
 | [0334-increasing-triplet-subsequence](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0334-increasing-triplet-subsequence/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
@@ -337,6 +338,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0198-house-robber](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0198-house-robber/) | Medium |
 | [0279-perfect-squares](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0279-perfect-squares/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0322-coin-change](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0322-coin-change/) | Medium |
 | [0338-counting-bits](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0338-counting-bits/) | Easy |
 | [0392-is-subsequence](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0392-is-subsequence/) | Easy |
 | [0435-non-overlapping-intervals](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
@@ -788,6 +790,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0207-course-schedule](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0279-perfect-squares](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0279-perfect-squares/) | Medium |
+| [0322-coin-change](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0322-coin-change/) | Medium |
 | [0399-evaluate-division](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0463-island-perimeter](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0547-number-of-provinces](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0547-number-of-provinces/) | Medium |
@@ -1170,6 +1173,7 @@ __This contains all the LeetCode solutions of mine.__
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0279-perfect-squares/) | Medium |
+| [0322-coin-change](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0322-coin-change/) | Medium |
 | [0494-target-sum](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0494-target-sum/) | Medium |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
@@ -1265,4 +1269,5 @@ __This contains all the LeetCode solutions of mine.__
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0279-perfect-squares/) | Medium |
+| [0322-coin-change](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0322-coin-change/) | Medium |
 <!---LeetCode Topics End-->
