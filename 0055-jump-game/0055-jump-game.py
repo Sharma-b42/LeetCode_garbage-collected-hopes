@@ -1,0 +1,15 @@
+class Solution:
+    def canJump(self, nums: list[int]) -> bool:
+        max_reach = 0
+        last = len(nums) - 1
+
+        for i, jump in enumerate(nums):
+            if i > max_reach:
+                return False
+            if i + jump > max_reach:
+                max_reach = i + jump
+            if max_reach >= last:
+                return True
+
+        return True
+     
