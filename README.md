@@ -19,6 +19,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0443-string-compression](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0443-string-compression/) | Medium |
 | [0481-magical-string](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0481-magical-string/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0633-sum-of-square-numbers/) | Medium |
+| [0763-partition-labels](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0763-partition-labels/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1768-merge-strings-alternately/) | Easy |
@@ -62,6 +63,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0649-dota2-senate](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0649-dota2-senate/) | Medium |
 | [0686-repeated-string-match](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0686-repeated-string-match/) | Medium |
 | [0720-longest-word-in-dictionary](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0720-longest-word-in-dictionary/) | Medium |
+| [0763-partition-labels](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0763-partition-labels/) | Medium |
 | [0796-rotate-string](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0796-rotate-string/) | Easy |
 | [0831-masking-personal-information](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0831-masking-personal-information/) | Medium |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
@@ -314,6 +316,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0605-can-place-flowers](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0605-can-place-flowers/) | Easy |
 | [0649-dota2-senate](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0649-dota2-senate/) | Medium |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
+| [0763-partition-labels](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0763-partition-labels/) | Medium |
 | [0860-lemonade-change](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0860-lemonade-change/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
@@ -585,6 +588,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0560-subarray-sum-equals-k](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0645-set-mismatch](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0645-set-mismatch/) | Easy |
 | [0720-longest-word-in-dictionary](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0720-longest-word-in-dictionary/) | Medium |
+| [0763-partition-labels](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0763-partition-labels/) | Medium |
 | [0815-bus-routes](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0815-bus-routes/) | Hard |
 | [0952-largest-component-size-by-common-factor](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
