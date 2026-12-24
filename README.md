@@ -104,6 +104,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0279-perfect-squares](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0279-perfect-squares/) | Medium |
 | [0292-nim-game](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0384-shuffle-an-array](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0384-shuffle-an-array/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -1225,6 +1226,7 @@ __This contains all the LeetCode solutions of mine.__
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0319-bulb-switcher/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
