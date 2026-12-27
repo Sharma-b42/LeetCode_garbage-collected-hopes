@@ -97,6 +97,7 @@ __This contains all the LeetCode solutions of mine.__
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -131,6 +132,7 @@ __This contains all the LeetCode solutions of mine.__
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -677,6 +679,7 @@ __This contains all the LeetCode solutions of mine.__
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
