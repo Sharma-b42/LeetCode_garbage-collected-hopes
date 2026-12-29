@@ -304,6 +304,7 @@ __This contains all the LeetCode solutions of mine.__
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3620-network-recovery-pathways/) | Hard |
 | [3693-climbing-stairs-ii](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -394,6 +395,7 @@ __This contains all the LeetCode solutions of mine.__
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3620-network-recovery-pathways/) | Hard |
 | [3693-climbing-stairs-ii](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -561,6 +563,7 @@ __This contains all the LeetCode solutions of mine.__
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1318-minimum-flips-to-make-a-or-b-equal-to-c/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/2571-minimum-operations-to-reduce-an-integer-to-0/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -960,6 +963,7 @@ __This contains all the LeetCode solutions of mine.__
 | [2642-design-graph-with-shortest-path-calculator](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/2642-design-graph-with-shortest-path-calculator/) | Hard |
 | [2685-count-the-number-of-complete-components](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [2858-minimum-edge-reversals-so-every-node-is-reachable](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/2858-minimum-edge-reversals-so-every-node-is-reachable/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3620-network-recovery-pathways/) | Hard |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -1260,6 +1264,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0207-course-schedule](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0207-course-schedule/) | Medium |
 | [0913-cat-and-mouse](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0913-cat-and-mouse/) | Hard |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3620-network-recovery-pathways/) | Hard |
 ## Brainteaser
 | Problem Name | Difficulty |
@@ -1338,4 +1343,8 @@ __This contains all the LeetCode solutions of mine.__
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0322-coin-change/) | Medium |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->
