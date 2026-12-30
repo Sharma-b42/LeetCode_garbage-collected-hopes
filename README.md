@@ -107,6 +107,7 @@ __This contains all the LeetCode solutions of mine.__
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0002-add-two-numbers/) | Medium |
+| [0048-rotate-image](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0048-rotate-image/) | Medium |
 | [0062-unique-paths](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
@@ -165,6 +166,7 @@ __This contains all the LeetCode solutions of mine.__
 | [0042-trapping-rain-water](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0045-jump-game-ii](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0045-jump-game-ii/) | Medium |
 | [0046-permutations](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0046-permutations/) | Medium |
+| [0048-rotate-image](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0048-rotate-image/) | Medium |
 | [0049-group-anagrams](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0051-n-queens](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0051-n-queens/) | Hard |
 | [0055-jump-game](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0055-jump-game/) | Medium |
@@ -659,6 +661,7 @@ __This contains all the LeetCode solutions of mine.__
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0048-rotate-image](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0048-rotate-image/) | Medium |
 | [0064-minimum-path-sum](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0064-minimum-path-sum/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0079-word-search](https://github.com/Sharma-b42/LeetCode_Solutions/tree/main/0079-word-search/) | Medium |
